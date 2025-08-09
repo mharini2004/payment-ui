@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Payment Form</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="breadcrumb">Account &gt; Payment methods</div>
+
+   
+    <div class="section">
+      <h3>Contact info</h3>
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter Email">
+    </div>
+
+    
+    <div class="section">
+      <h3>Shipping</h3>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter Name">
+
+      <label for="country">Country or region</label>
+      <select id="country" aria-placeholder="select country">
+        <option>United States</option>
+        <option>India</option>
+        <option>Japan</option>
+        <option>South korea</option>
+        <option>China</option>
+      </select>
+
+      <label for="address">Address line 1</label>
+      <input type="text" id="address" placeholder="e.g(210 Townsend st.)">
+    </div>
+
+    <div class="section">
+      <h3>Payment</h3>
+      <div class="payment-tabs">
+        <div class="tab active">Card</div>
+        <div class="tab">Google Pay</div>
+        <div class="tab">Bank</div>
+      </div>
+
+      <label for="card">Card number</label>
+      <div class="card-input-wrapper">
+        <input type="text" id="card" placeholder="eg(1234 )" width="50%" >
+        <div class="card-icons-inside">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa"width="30px" height="20px">
+          <img src="mc.png" alt="MasterCard"width="30px" height="50px">
+          <img src="stripe.png" alt="Stripe"width="40px" height="40px">
+        </div>
+      </div>
+
+      <div class="row">
+        <input type="text" placeholder="MM / YY">
+        <input type="text" placeholder="CVC">
+      </div>
+
+      <div class="checkbox-wrapper">
+        <input type="checkbox" checked>
+        <label>Billing is same as shipping information</label>
+      </div>
+
+      <p class="note">
+        By providing your card information, you allow Name Shop to change your card for future payments in accordance with their terms.
+      </p>
+
+      <div class="buttons">
+        <button class="btn cancel">Cancel</button>
+        <button class="btn save">Save</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
